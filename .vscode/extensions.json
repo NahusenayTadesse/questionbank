@@ -1,8 +1,14 @@
 {
 	"recommendations": [
 		"svelte.svelte-vscode",
+<<<<<<< HEAD
 		"esbenp.prettier-vscode",
 		"dbaeumer.vscode-eslint",
 		"bradlc.vscode-tailwindcss"
+=======
+		"bradlc.vscode-tailwindcss",
+		"esbenp.prettier-vscode",
+		"dbaeumer.vscode-eslint"
+>>>>>>> template/main
 	]
 }

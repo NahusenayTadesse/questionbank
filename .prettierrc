@@ -3,10 +3,15 @@
 	"singleQuote": true,
 	"trailingComma": "none",
 	"printWidth": 100,
+<<<<<<< HEAD
 	"plugins": [
 		"prettier-plugin-svelte",
 		"prettier-plugin-tailwindcss"
 	],
+=======
+	"plugins": ["prettier-plugin-svelte", "prettier-plugin-tailwindcss"],
+	"tailwindStylesheet": "./src/routes/layout.css",
+>>>>>>> template/main
 	"overrides": [
 		{
 			"files": "*.svelte",
@@ -14,6 +19,10 @@
 				"parser": "svelte"
 			}
 		}
+<<<<<<< HEAD
 	],
 	"tailwindStylesheet": "./src/routes/layout.css"
+=======
+	]
+>>>>>>> template/main
 }
