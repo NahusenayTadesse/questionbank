@@ -7,6 +7,10 @@ node_modules
 .wrangler
 /.svelte-kit
 /build
+local.db*
+*.db-shm
+*.db-wal
+build.tar
 
 # OS
 .DS_Store
